@@ -7,3 +7,6 @@ ROS 2 ile dikdortgen alanını hesaplayan `alan_interfaces` ve `alan_py` paketle
 cd ~/ros2_ws
 colcon build --packages-select alan_interfaces alan_py
 source install/setup.bash
+
+## Ekran Goruntusu
+![ekran goruntusu](ekran_goruntusu.png)
